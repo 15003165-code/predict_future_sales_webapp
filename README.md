@@ -29,6 +29,13 @@ pip install -r requirements.txt
 streamlit run app.py                 # http://localhost:8501
 ```
 
+Si el puerto 8501 ya está ocupado por otra aplicación, se puede usar otro
+solo para esa ejecución:
+
+```bash
+streamlit run app.py --server.port 8510   # http://localhost:8510
+```
+
 Para la sección de Predicción, levantar antes el API en otra terminal
 (ver el README del API):
 
