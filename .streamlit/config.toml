@@ -1,0 +1,21 @@
+# Tema de la web app: paleta sobria azul marino y verde azulado.
+# El usuario puede cambiar entre claro y oscuro desde el menú
+# de la esquina superior derecha (Settings).
+
+[server]
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme.light]
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F8"
+textColor = "#1E2A35"
+
+[theme.dark]
+primaryColor = "#7FB2E5"
+backgroundColor = "#0F1720"
+secondaryBackgroundColor = "#1B2633"
+textColor = "#E6EDF3"
