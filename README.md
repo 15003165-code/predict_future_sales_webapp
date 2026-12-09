@@ -181,6 +181,8 @@ Estilo tecnológico definido por el grupo, con solo dos colores de acento
   en `.streamlit/config.toml`. El tema se cambia en el menú de la esquina
   superior derecha (Settings).
 - Títulos con la tipografía Orbitron y texto con Exo 2 (Google Fonts).
+- Fondo tecnológico: cuadrícula, patrón de circuitos con pulso lento y
+  resplandores cian y violeta.
 - Tarjetas de KPIs, secciones y gráficas con borde luminoso
   (`components/estilo.py`).
 - Las gráficas cambian sus colores según el tema activo.
