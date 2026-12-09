@@ -161,7 +161,7 @@ core/config.py          # Rutas, URL del API, menú, nombres en español
 services/data.py        # Carga de datos (con caché), filtros, agregaciones y variables
 services/api.py         # Cliente HTTP del API y manejo de errores
 services/validaciones.py  # Validaciones de coherencia del formulario
-components/             # Menú, filtros, KPIs, gráficas, formularios y modales
+components/             # Estilo, menú, filtros, KPIs, gráficas, formularios y modales
 views/dashboard.py      # Vista Dashboard
 views/prediccion.py     # Vista Predicción
 data/                   # Datos agregados para el dashboard y el formulario
@@ -174,6 +174,13 @@ reutilizables, `services/` obtiene datos (archivo o API) sin dibujar nada y
 
 ## Identidad visual
 
-Paleta sobria de azul marino y verde azulado, con tema claro y oscuro en
-`.streamlit/config.toml`. El tema se cambia en el menú de la esquina superior
-derecha (Settings). Las gráficas cambian sus colores según el tema activo.
+Estilo tecnológico definido por el grupo, con solo dos colores de acento
+(cian y violeta) para mantener una paleta sobria:
+
+- Tema **oscuro** (fondo azul noche) y tema **claro** (fondo blanco azulado)
+  en `.streamlit/config.toml`. El tema se cambia en el menú de la esquina
+  superior derecha (Settings).
+- Títulos con la tipografía Orbitron y texto con Exo 2 (Google Fonts).
+- Tarjetas de KPIs, secciones y gráficas con borde luminoso
+  (`components/estilo.py`).
+- Las gráficas cambian sus colores según el tema activo.

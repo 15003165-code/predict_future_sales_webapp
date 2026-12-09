@@ -2,6 +2,7 @@
 
 import streamlit as st
 
+from components.estilo import dibujar_encabezado
 from components.formularios import (
     formulario_un_par,
     matriz_pares,
@@ -68,10 +69,12 @@ def seccion_varios_pares() -> None:
 
 def mostrar_prediccion() -> None:
     """Arma la pantalla de Predicción (necesita el API corriendo)."""
-    st.title("🔮 Predicción de ventas")
-    st.caption("Estima las unidades que venderá un producto en una tienda "
-               "en un mes, usando el modelo del proyecto 2 a través del "
-               "API.")
+    dibujar_encabezado(
+        "MODELO DE FORECASTING",
+        "Predicción de ventas",
+        "Unidades que venderá un producto en una tienda en un mes · "
+        "Modelo Gradient Boosting del proyecto 2 a través del API",
+    )
 
     if api.api_activo():
         st.success(f"API conectado en {URL_API}", icon="✅")

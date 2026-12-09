@@ -6,6 +6,7 @@ Ejecutar con:
 
 import streamlit as st
 
+from components.estilo import aplicar_estilo
 from components.menu import dibujar_menu
 from views.dashboard import mostrar_dashboard
 from views.prediccion import mostrar_prediccion
@@ -16,6 +17,7 @@ st.set_page_config(
     layout="wide",
 )
 
+aplicar_estilo()
 seccion = dibujar_menu()
 
 if seccion == "Dashboard":

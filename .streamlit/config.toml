@@ -1,4 +1,4 @@
-# Tema de la web app: paleta sobria azul marino y verde azulado.
+# Tema de la web app: estilo tecnológico con acentos cian y violeta.
 # El usuario puede cambiar entre claro y oscuro desde el menú
 # de la esquina superior derecha (Settings).
 
@@ -9,13 +9,13 @@ port = 8501
 gatherUsageStats = false
 
 [theme.light]
-primaryColor = "#1F4E79"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F2F5F8"
-textColor = "#1E2A35"
+primaryColor = "#0077FF"
+backgroundColor = "#F5F8FF"
+secondaryBackgroundColor = "#E6EDFB"
+textColor = "#0B1530"
 
 [theme.dark]
-primaryColor = "#7FB2E5"
-backgroundColor = "#0F1720"
-secondaryBackgroundColor = "#1B2633"
-textColor = "#E6EDF3"
+primaryColor = "#00E5FF"
+backgroundColor = "#0A0F1E"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E6F1FF"

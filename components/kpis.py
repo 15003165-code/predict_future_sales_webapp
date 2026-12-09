@@ -56,22 +56,23 @@ def dibujar_kpis(filtrado: dict, total: dict, hay_filtros: bool) -> None:
     )
     col2.metric(
         "Ingresos (rublos)",
-        f"{filtrado['ingresos']:,.0f}",
+        f"{filtrado['ingresos'] / 1e6:,.1f} M",
         porcentaje(filtrado["ingresos"], total["ingresos"])
         if hay_filtros else None,
         delta_color="off",
         border=True,
     )
     col3.metric(
-        "Unidades promedio por mes",
+        "Promedio mensual",
         f"{filtrado['promedio_mensual']:,.0f}",
         variacion(filtrado["promedio_mensual"], total["promedio_mensual"])
         if hay_filtros else None,
         delta_color="off",
         border=True,
+        help="Unidades vendidas promedio por mes",
     )
     col4.metric(
-        "Tienda con más ventas",
+        "Tienda líder",
         "Tienda " + filtrado["mejor_tienda"].split(" - ")[0]
         if filtrado["mejor_tienda"] != "-" else "-",
         porcentaje(filtrado["unidades_mejor_tienda"], total["unidades"])

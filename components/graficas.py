@@ -9,17 +9,19 @@ import plotly.graph_objects as go
 import streamlit as st
 from plotly.subplots import make_subplots
 
-# Paleta sobria del grupo: azul marino y verde azulado
+# Paleta del grupo: cian y violeta "neón" (mismos colores del estilo)
 PALETAS = {
     "light": {
-        "principal": "#1F4E79",
-        "secundario": "#2E8B8B",
-        "escala": ["#F2F5F8", "#9DB9D3", "#1F4E79"],
+        "principal": "#0077FF",
+        "secundario": "#7C3AED",
+        "escala": ["#F5F8FF", "#7FB8FF", "#0077FF", "#4C1D95"],
+        "rejilla": "rgba(0, 119, 255, 0.12)",
     },
     "dark": {
-        "principal": "#7FB2E5",
-        "secundario": "#6CC5B0",
-        "escala": ["#16202B", "#3D6A93", "#A9D1F5"],
+        "principal": "#00E5FF",
+        "secundario": "#8B5CF6",
+        "escala": ["#0A0F1E", "#123B6B", "#00B8D9", "#00E5FF"],
+        "rejilla": "rgba(0, 229, 255, 0.12)",
     },
 }
 
@@ -30,17 +32,26 @@ def paleta() -> dict:
     Returns:
         Diccionario con los colores principal, secundario y escala.
     """
-    tema = st.context.theme.type or "light"
-    return PALETAS.get(tema, PALETAS["light"])
+    tema = st.context.theme.type or "dark"
+    return PALETAS.get(tema, PALETAS["dark"])
 
 
 def dibujar(figura: go.Figure) -> None:
-    """Muestra una gráfica a todo el ancho.
+    """Muestra una gráfica a todo el ancho, con fondo transparente.
 
     Args:
         figura: Gráfica de Plotly.
     """
-    figura.update_layout(margin={"l": 10, "r": 10, "t": 50, "b": 10})
+    rejilla = paleta()["rejilla"]
+    figura.update_layout(
+        margin={"l": 10, "r": 10, "t": 50, "b": 10},
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        font_family="Exo 2, sans-serif",
+        title_font_family="Orbitron, sans-serif",
+    )
+    figura.update_xaxes(gridcolor=rejilla)
+    figura.update_yaxes(gridcolor=rejilla)
     st.plotly_chart(figura, width="stretch", theme="streamlit")
 
 

@@ -3,6 +3,7 @@
 import streamlit as st
 
 from components import graficas
+from components.estilo import dibujar_encabezado
 from components.filtros import dibujar_filtros
 from components.kpis import dibujar_kpis
 from core.config import COLUMNAS_ES
@@ -11,9 +12,12 @@ from services import data
 
 def mostrar_dashboard() -> None:
     """Arma la pantalla del Dashboard (no necesita el API)."""
-    st.title("📊 Dashboard de ventas")
-    st.caption("Ventas de enero de 2013 a octubre de 2015. Las unidades "
-               "incluyen devoluciones (valores negativos).")
+    dibujar_encabezado(
+        "ANALÍTICA DE VENTAS",
+        "Dashboard de ventas",
+        "Enero de 2013 a octubre de 2015 · Las unidades incluyen "
+        "devoluciones (valores negativos)",
+    )
 
     ventas = data.cargar_ventas()
     tiendas = data.cargar_tiendas()
