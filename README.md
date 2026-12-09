@@ -7,14 +7,14 @@ Tiene dos secciones:
   de 2015). Funciona sin el API.
 - **Predicción**: estima las unidades que venderá un producto en una tienda en
   un mes, para una o varias combinaciones tienda-producto. Usa el
-  [API de predicción](../predict_future_sales_api), que debe estar corriendo.
+  [API de predicción](https://github.com/15003165-code/predict_future_sales_api), que debe estar corriendo.
 
 La web app **no carga el modelo**: solo lo usa a través del API.
 
 | Pieza | Repositorio |
 |---|---|
 | Investigación (proyectos 1 y 2) | [Proyecto-1](https://github.com/15003165-code/Proyecto-1) |
-| API de predicción | predict_future_sales_api |
+| API de predicción | [predict_future_sales_api](https://github.com/15003165-code/predict_future_sales_api) |
 | Web app | este repositorio |
 
 ## Cómo ejecutar la web app
